@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaaS Demo Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background: #0066ff;
+            color: white;
+            padding: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .container {
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 60%;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        button {
+            background: #0066ff;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #004ed4;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            background: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Simple Website – PaaS Deployment Demo
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Welcome to My PaaS Demo App</h2>
+        <p>This website is deployed using a free PaaS provider.</p>
+
+        <p><b>Click the button below:</b></p>
+
+        <button onclick="sayHello()">Click Me</button>
+
+        <p id="message" style="margin-top:20px; font-size:18px; font-weight:bold;"></p>
+    </div>
+</div>
+
+<footer>
+    Created for Cloud Computing PaaS Assignment © 2024
+</footer>
+
+<script>
+    function sayHello() {
+        document.getElementById("message").innerHTML = "Hello! Your PaaS app is working!";
+    }
+</script>
+
+</body>
+</html>
